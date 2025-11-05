@@ -1,0 +1,7 @@
+com\example\boleto\utils\ConsoleLogger.class
+com\example\boleto\utils\BoletoDataGenerator.class
+com\example\boleto\runners\TestRunner.class
+com\example\boleto\rules\BoletoFieldRules$FieldRule.class
+com\example\boleto\rules\BoletoFieldRules.class
+com\example\boleto\services\ApiService.class
+test\java\com\exemple\boleto\steps\BoletoSteps.class
